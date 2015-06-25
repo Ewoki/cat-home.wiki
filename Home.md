@@ -22,8 +22,7 @@ right into Udacity!
 I will have to rummage a dusty pile of old CDs and see if I can retrieve a copy of the  
 original code, as written in 1998 and then publish it here. I will also  
 have to go to the www.popcom.gov.ph website to extract a copy of the newer 
-(revised) version  
-of "Population Monitor".  In the meantime, this will also be my wiki  
+(revised) version of "Population Monitor".  In the meantime, this will also be my wiki  
 for the required project of the online course "Introduction to JavaScript" which  
 I plan to expand to become a Personnel Information System (PIS) for offices/agencies  
 of the Philippine government.
